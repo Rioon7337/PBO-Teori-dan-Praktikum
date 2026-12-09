@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.mycompany.pbo_w12s2_41425034.ToysRentTest
+-------------------------------------------------------------------------------
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.278 s -- in com.mycompany.pbo_w12s2_41425034.ToysRentTest

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.278" tests="18" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="jpda.address" value="49852"/>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\semester_3\Pemrograman Berorientasi Objek (3)  PBO  -- W7 T --\PBO-Teori-dan-Praktikum\Week 12\Praktik\PBO_W12S2_41425034\target\test-classes;D:\semester_3\Pemrograman Berorientasi Objek (3)  PBO  -- W7 T --\PBO-Teori-dan-Praktikum\Week 12\Praktik\PBO_W12S2_41425034\target\classes;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\ASUS\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\ASUS\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="forkMode" value="once"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="user.country" value="ID"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="D:\Java\jdk23\bin"/>
+    <property name="sun.java.command" value="C:\Users\ASUS\AppData\Local\Temp\surefire3172006641854658859\surefirebooter-20261127102301606_3.jar C:\Users\ASUS\AppData\Local\Temp\surefire3172006641854658859 2026-11-27T10-23-01_195-jvmRun1 surefire-20261127102301606_1tmp surefire_0-20261127102301606_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="com.mycompany.pbo_w12s2_41425034.ToysRentTest"/>
+    <property name="surefire.test.class.path" value="D:\semester_3\Pemrograman Berorientasi Objek (3)  PBO  -- W7 T --\PBO-Teori-dan-Praktikum\Week 12\Praktik\PBO_W12S2_41425034\target\test-classes;D:\semester_3\Pemrograman Berorientasi Objek (3)  PBO  -- W7 T --\PBO-Teori-dan-Praktikum\Week 12\Praktik\PBO_W12S2_41425034\target\classes;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\ASUS\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\ASUS\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\ASUS"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="D:\Java\jdk23"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\semester_3\Pemrograman Berorientasi Objek (3)  PBO  -- W7 T --\PBO-Teori-dan-Praktikum\Week 12\Praktik\PBO_W12S2_41425034"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\ASUS\AppData\Local\Temp\surefire3172006641854658859\surefirebooter-20261127102301606_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="23.0.2+7-58"/>
+    <property name="user.name" value="ASUS"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="jpda.listen" value="true"/>
+    <property name="maven.ext.class.path" value="D:\Java\NetBeans-24\netbeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\ASUS\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\ASUS\AppData\Local\Temp\"/>
+    <property name="java.version" value="23.0.2"/>
+    <property name="user.dir" value="D:\semester_3\Pemrograman Berorientasi Objek (3)  PBO  -- W7 T --\PBO-Teori-dan-Praktikum\Week 12\Praktik\PBO_W12S2_41425034"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="D:\Java\jdk23\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\MinGW\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\mingw64\bin;D:\node js\;D:\net bird\Netbird;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;D:\Rioon\Git\cmd;C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\ASUS\AppData\Local\Programs\Python\Python314\;C:\Users\ASUS\AppData\Local\Programs\Python\Launcher\;C:\Users\ASUS\AppData\Local\pnpm;C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps;D:\Rioon\Microsoft VS Code\bin;C:\Users\ASUS\AppData\Roaming\npm;C:\Users\ASUS\AppData\Local\Python\bin;C:\Users\ASUS\AppData\Roaming\Composer\vendor\bin;C:\Users\ASUS\AppData\Local\GitHubDesktop\bin;D:\Rioon\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="23.0.2+7-58"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="67.0"/>
+    <property name="maven.surefire.debug" value="-agentlib:jdwp=transport=dt_socket,server=n,address=49852"/>
+  </properties>
+  <testcase name="testAlamatDuplikat" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.057"/>
+  <testcase name="testConcurrencyUniqueIdGenerator" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.05"/>
+  <testcase name="testItemCocokUsia" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.005"/>
+  <testcase name="testPembatalanMelepasReservasi" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.018">
+    <system-out><![CDATA[Admin mengecek pesanan PSN-0101...
+  #4 Sepeda Plastik (Merah) tersedia
+]]></system-out>
+  </testcase>
+  <testcase name="testLevelDinamisDanRoyalti" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.002"/>
+  <testcase name="testConcurrencySaldoRoyalti" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.012"/>
+  <testcase name="testLamaSewaTidakValid" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.002"/>
+  <testcase name="testBarangDuplikatDalamPesanan" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.001"/>
+  <testcase name="testChatKosongDitolak" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.003"/>
+  <testcase name="testValidasiReview" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.024">
+    <system-out><![CDATA[Admin mengecek pesanan PSN-0104...
+  #10 Sepeda Plastik (Merah) tersedia
+PSN-0104 sudah dibayar, dapat 8 poin
+  Royalti Rp4000 untuk Budi
+]]></system-out>
+  </testcase>
+  <testcase name="testBayarSebelumKonfirmasiDitolak" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.003"/>
+  <testcase name="testPerhitunganTarifSewa" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.001"/>
+  <testcase name="testConcurrencyPencegahanDoublePayment" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.008">
+    <system-out><![CDATA[Admin mengecek pesanan PSN-0107...
+  #13 Sepeda Plastik (Merah) tersedia
+PSN-0107 sudah dibayar, dapat 8 poin
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+Belum bisa bayar. Status sekarang: Disiapkan
+]]></system-out>
+  </testcase>
+  <testcase name="testConcurrencyPoinAnggota" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.01"/>
+  <testcase name="testItemRentangUsiaTidakValid" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.007"/>
+  <testcase name="testKirimSebelumBayarDitolak" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.002">
+    <system-out><![CDATA[Admin mengecek pesanan PSN-0108...
+  #16 Sepeda Plastik (Merah) tersedia
+]]></system-out>
+  </testcase>
+  <testcase name="testKategoriHierarki" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.001"/>
+  <testcase name="testConcurrencyPencegahanDoubleBooking" classname="com.mycompany.pbo_w12s2_41425034.ToysRentTest" time="0.006"/>
+</testsuite>
